@@ -1,6 +1,6 @@
 cask "jott" do
-  version "1.0"
-  sha256 "d3bd5d7efcccb62cab03141286cf05af4c37b60b029da275a36cde833db78a82"
+  version "1.1"
+  sha256 "fa50276d472b0104e02c4e12613ac21e54dfb330054c6953f8c4d6ea585e3286"
 
   url "https://github.com/rsmike/jott/releases/download/v#{version}/Jott-#{version}.zip"
   name "Jott"
