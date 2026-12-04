@@ -1,6 +1,6 @@
 cask "blik" do
-  version "1.5"
-  sha256 "fd513dd956923d92c75153aaf180f7541298b9bc982b43362facb88aa364b680"
+  version "1.6"
+  sha256 "7c6fc1ee0078b0d5498bcdd2b9be7f79b4aafa7c36a78d9c11ae93702c7eef53"
 
   url "https://github.com/rsmike/blik/releases/download/v#{version}/Blik-#{version}.zip"
   name "Blik"
